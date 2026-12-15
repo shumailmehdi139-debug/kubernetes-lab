@@ -1,0 +1,13 @@
+# Secrets and local credentials
+*secret*.yaml
+*secret*.yml
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary / editor files
+*.swp
+*.swo
+*~
+.DS_Store
